@@ -1,0 +1,41 @@
+  body{
+   font-family: Arial;
+   margin-top: 0px;
+   margin-bottom: 0px; 
+  }
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 390px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 375px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 320px) {
+  body {
+    overflow-x: hidden;
+  }
+}

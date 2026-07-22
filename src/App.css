@@ -1,0 +1,83 @@
+.app-container{
+        max-width: 600px;
+        margin-left:auto;
+        margin-right: auto;
+        
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+
+      }
+
+     
+      
+
+      .welcome-message {
+        color: rgb(120, 120, 120);
+        text-align: center;
+      }
+
+@media (max-width: 1200px) {
+  .app-container {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 992px) {
+  .app-container {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    max-width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 576px) {
+  .app-container {
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 100dvh;
+  }
+
+  .welcome-message {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+@media (max-width: 390px) {
+  .app-container {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}
+
+@media (max-width: 375px) {
+  .app-container {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}
+
+@media (max-width: 320px) {
+  .app-container {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .welcome-message {
+    font-size: 13px;
+  }
+}
